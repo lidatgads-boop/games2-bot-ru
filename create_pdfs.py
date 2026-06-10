@@ -52,32 +52,32 @@ def make_pdf(filename: str, title: str, sections: list[tuple[str, str]]) -> None
 def create_guide_start():
     make_pdf("guide_start_ru.pdf", "Pervyy Uroven': Pervye shagi", [
         ("Vybor platformy", (
-            "Esli u vas est' komp'yuter - nachните s PK. Skachayte Steam besplatno i posmotrite razdel "
+            "Esli u vas est' komp'yuter - nachnite s PK. Skachayte Steam besplatno i posmotrite razdel "
             "'Besplatnye igry'. Eto ne trebuet pokupki konsoli.\n\n"
             "Smartfon - samyy dostupnyy vkhod: sotni besplatnykh igr bez dopolnitel'nykh zatrat.\n\n"
-            "Konsol' (PlayStation, Xbox, Switch) - esli khochetсya prostoty i zakonchennosti opyta."
+            "Konsol' (PlayStation, Xbox, Switch) - esli khochetsya prostoty i zakonchennosti opyta."
         )),
         ("Pervye igry bez riska", (
-            "Rocket League - besplatno, matchi po 5 minut, pravila ob"yasneny za minutu.\n\n"
-            "Epic Games Store - besplatnye igry kazhdуyu nedelyu. Skachayte i probuyте raznyye zhanry.\n\n"
+            "Rocket League - besplatno, matchi po 5 minut, pravila ob'yasneny za minutu.\n\n"
+            "Epic Games Store - besplatnye igry kazhduyu nedelyu. Skachayte i probujte raznyye zhanry.\n\n"
             "Steam - mozhno sortirovat' besplatnye igry po otsenam pol'zovateley."
         )),
         ("Pervye chasy v igre", (
-            "Pervyy chas - samyy slozhnyy. Pochti v lyuboy igre. Ne brosayте posle 20 minut.\n\n"
+            "Pervyy chas - samyy slozhnyy. Pochti v lyuboy igre. Ne brosajte posle 20 minut.\n\n"
             "Vybirayte legkuyu slozhnost' - eto normal'no i ne vliyaet na kachestvo opyta.\n\n"
             "Chitayte gaidy - net pravila, zapreshchayushchego pol'zovat'sya podskazkami."
         )),
         ("Gde kupit' igry vygodno", (
             "Steam rasprodazhi - iyun' i dekabr'. Skidki 40-90% na tysyachi igr.\n\n"
             "Humble Bundle - nabory igr po tsene odnoy.\n\n"
-            "Epic Games Store - besplatnaya igra kazhdуyu nedelyu bez usloviy."
+            "Epic Games Store - besplatnaya igra kazhduyu nedelyu bez usloviy."
         )),
     ])
 
 
 def create_top10():
     make_pdf("top10_games_ru.pdf", "Pervyy Uroven': Top-10 dlya nachala", [
-        ("Stardew Valley", "Ferma bez stressa. Ideal'nyy pervyy opyt dlya tekh, kto khochet raslаbit'sya. Net dedlaynov, net nakazaniy."),
+        ("Stardew Valley", "Ferma bez stressa. Ideal'nyy pervyy opyt dlya tekh, kto khochet raslabit'sya. Net dedlaynov, net nakazaniy."),
         ("Portal", "Luchshaya igra-obucheniye: tri chasa postepenno uslozhnayushchikhsya golovolomok."),
         ("What Remains of Edith Finch", "Interaktivnaya istoriya na 2-3 chasa. Blizhe k kino, chem k igre."),
         ("Minecraft (tvorcheskiy rezhim)", "Absolyutnaya svoboda stroitel'stva. Nikakikh pravil, krome vashikh."),
@@ -92,12 +92,12 @@ def create_top10():
 
 def create_glossary():
     make_pdf("glossary_beginner_ru.pdf", "Pervyy Uroven': Slovar' novichka", [
-        ("Geymplеy (Gameplay)", "Sam protsess igry - chto vy delaete rukami."),
+        ("Geympley (Gameplay)", "Sam protsess igry - chto vy delaete rukami."),
         ("Mekhanika", "Konkretnoye pravilo ili sistema v igre."),
         ("NPS (NPC)", "Non-Player Character - personazh, upravlyayemyy komp'yuterom."),
         ("Prokachka", "Razvitiye personazha: opyt, novye sposobnosti."),
-        ("Sokhraneniye (Save)", "Zapis' progressa. Avto-seyvа - igra sokhryanyaetsya sama."),
-        ("Lut (Loot)", "Predmety, kotorye podbirаyete v igre."),
+        ("Sokhraneniye (Save)", "Zapis' progressa. Avto-seyva - igra sokhryanyaetsya sama."),
+        ("Lut (Loot)", "Predmety, kotorye pobirayete v igre."),
         ("Gayd (Guide)", "Instruktsiya ili podskazka. Normal'no pol'zovat'sya gaydami."),
         ("Patch", "Obnovleniye igry: ispravleniye oshibok, izmeneniye balansa."),
         ("DLC", "Downloadable Content - platnoye dopolneniye k igre."),
