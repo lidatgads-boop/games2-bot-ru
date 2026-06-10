@@ -1,15 +1,23 @@
+import os
 from aiogram import Router
 from aiogram.filters import CommandStart, Command
-from aiogram.types import Message, CallbackQuery
+from aiogram.types import Message, CallbackQuery, FSInputFile
 from texts.content import START_TEXT, ABOUT_TEXT, SUPPORT_TEXT
 from keyboards.main_kb import main_menu_kb, back_to_main_kb
 
 router = Router()
 
+WELCOME_IMAGE = os.path.join(os.path.dirname(__file__), "..", "assets", "welcome.jpg")
+
 
 @router.message(CommandStart())
 async def cmd_start(message: Message) -> None:
-    await message.answer(START_TEXT, parse_mode="HTML", reply_markup=main_menu_kb())
+    await message.answer_photo(
+        photo=FSInputFile(WELCOME_IMAGE),
+        caption=START_TEXT,
+        parse_mode="HTML",
+        reply_markup=main_menu_kb(),
+    )
 
 
 @router.message(Command("help"))
